@@ -1,0 +1,12 @@
+Pharmacy: MedSure Online Pharmacy
+Address: 8 Health Plaza, Bengaluru
+Phone: 080-5555-1212
+Order / Prescription ID: MAIL-RX-77821
+Execution Date: 2026-07-06
+
+Confirmed medicines:
+Metformin 500mg once daily for 30 days
+Atorvastatin 20mg nightly for 30 days
+
+Digital pharmacy stamp: MedSure License KA-PH-88012 Verified 2026-07-06
+
